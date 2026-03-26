@@ -1,0 +1,76 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body{
+ background: linear-gradient(#959656,#ff7200);
+ background-position: center;
+ background-size: cover;
+ background-repeat: no-repeat;
+ background-attachment: fixed;
+ height: 100vh;
+text-align: center;
+ 
+}
+.container{
+    padding: 10px auto;
+    background-color: green;
+}
+.container h1{
+    font-size: 34px;
+    font-weight: 800;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-transform: capitalize;
+    margin-bottom: 10px;
+}
+.btn button{
+    padding: 10px 20px;
+    font-size: 20px;
+    font-weight: 600;
+    border-radius: 8px;
+    outline: 0;
+    border: 0;
+    margin-left: 10px;
+    text-transform: capitalize;
+    cursor: pointer;
+}
+.container p{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 22px;
+    margin: 5px;
+}
+.container .color{
+    text-align: center;
+    background-color: #ff7200;
+    width: 550px;
+    height: 300px;
+    margin: 20px auto;
+    border-radius: 8px;
+
+
+}
+.conta{
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    width: 400px;
+    padding: 20px;
+    box-shadow: 5px 5px 30px rgba(216, 209, 5, 0.3);
+    border-radius: 5px;
+    margin: 10px auto;
+}
+.conta label{
+    font-size: 22px;
+    font-weight: 500;
+    margin-bottom: 10x;
+}
+.conta input{
+    padding: 10px;
+    outline: 0;
+    border: 0;
+    font-size: 20px;
+    border-radius: 8px;
+
+}
